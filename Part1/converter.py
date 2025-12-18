@@ -1,7 +1,6 @@
 # Файл converter.py
 # Автор: Бабаян Г.А.
 # Вариант: 1
-# Этот файл является частью проекта 'hello-engineer'
 
 def run_converter():
     """
